@@ -8,6 +8,8 @@ A new member signs up at the gym front desk.
 
 Signing up takes two steps: creating their login account, and creating their member card. The login account is created first—it works. One second later, creating the member card fails because the plan is invalid. Without a transaction, the person is stuck with a login account and no member card—a half-built, broken account.
 
+![Http Request_20261129_182218_0000.png](https://github.com/user-attachments/assets/5c97665e-0fb8-466f-a5c7-00ebea9bff9d)
+
 ## In Real Software
 
 In a backend API, this is called a **Partial Failure**.
